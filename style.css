@@ -1,0 +1,142 @@
+
+/* Umumiy stil */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5eee5;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #713f24, #d28b45);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Menyu */
+nav {
+    background-color: #3e2723;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Asosiy qism */
+main {
+    padding: 25px;
+    text-align: center;
+}
+
+/* Bo'limlar */
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 850px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+h2 {
+    color: #8b4513;
+    font-size: 28px;
+}
+
+h3 {
+    color: #a0522d;
+}
+
+/* Rasmlar */
+img {
+    margin: 10px;
+    border-radius: 12px;
+    max-width: 90%;
+}
+
+/* Jadval */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #8b4513;
+}
+
+th {
+    background-color: #a0522d;
+    color: white;
+}
+
+/* Tugmalar */
+button {
+    background-color: #a0522d;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #5d301d;
+}
+
+/* Forma */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    gap: 10px;
+    text-align: left;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 100px;
+}
+
+/* Pastki qism */
+footer {
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Telefon uchun */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 15px;
+    }
+
+    table {
+        width: 100%;
+    }
+}

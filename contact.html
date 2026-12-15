@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aloqa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Biz bilan bog'laning</h1>
+</header>
+
+<nav>
+    <a href="index.html">Bosh sahifa</a>
+    <a href="about.html">Biz haqimizda</a>
+    <a href="contact.html">Aloqa</a>
+</nav>
+
+<main>
+    <section>
+        <h2>Kontaktlar</h2>
+        <p>Telefon: +998 90 123 45 67</p>
+        <p>Manzil: Toshkent, O'zbekiston</p>
+    </section>
+
+    <section>
+        <h2>Xabar yuborish</h2>
+
+        <form onsubmit="return sendMessage()">
+            <label>Ismingiz:</label>
+            <input type="text" id="name" required>
+
+            <label>Telefon:</label>
+            <input type="tel" id="phone" required>
+
+            <label>Xabaringiz:</label>
+            <textarea id="message" required></textarea>
+
+            <button type="submit">Yuborish</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>Kichik Cafe - 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
